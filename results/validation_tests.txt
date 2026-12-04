@@ -1,0 +1,14 @@
+test_exhaustive_candidates_and_prefix_cache (test_model.ModelTests.test_exhaustive_candidates_and_prefix_cache) ... ok
+test_hand_path (test_model.ModelTests.test_hand_path) ... ok
+test_network_and_repeatability (test_model.ModelTests.test_network_and_repeatability) ... ok
+test_orders_singletons_duplicates (test_model.ModelTests.test_orders_singletons_duplicates) ... ok
+test_star_clique_not_sufficient (test_model.ModelTests.test_star_clique_not_sufficient) ... ok
+test_exact_partition_and_matching (test_optimization.OptimizationTests.test_exact_partition_and_matching) ... ok
+test_single_order_metrics (test_optimization.OptimizationTests.test_single_order_metrics) ... ok
+test_timeout_not_certified (test_optimization.OptimizationTests.test_timeout_not_certified) ... ok
+test_weight_not_cardinality (test_optimization.OptimizationTests.test_weight_not_cardinality) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.219s
+
+OK

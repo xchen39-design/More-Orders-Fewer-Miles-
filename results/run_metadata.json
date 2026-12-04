@@ -1,0 +1,101 @@
+{
+  "config": {
+    "grid_size": 11,
+    "node_spacing_km": 0.5,
+    "edge_length_min_km": 0.4,
+    "edge_length_max_km": 0.6,
+    "road_seed": 332,
+    "depot": [
+      5,
+      5
+    ],
+    "speed_kmh": 30,
+    "demands": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "limits": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "order_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "delta_min": 10,
+    "lambda": 1,
+    "near_optimal_tolerance": 0.02,
+    "feasibility_tolerance": 1e-08,
+    "ilp_time_limit_s": 60,
+    "example_seed": 0,
+    "example_n": 10
+  },
+  "config_fingerprint": "4ad48653fc0825b0f310a5ac876aa8e721389ab12ef363a0fae8ab33095e796c",
+  "pilot": false,
+  "started_utc": "2026-12-04T02:13:34.540015+00:00",
+  "command": "C:\\Users\\Liumy\\Desktop\\MATH 332\\food_delivery_graph_project\\src\\experiments.py",
+  "python": "3.13.7",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "networkx": "3.7",
+    "matplotlib": "3.11.2"
+  },
+  "solver_options": {
+    "time_limit": 60,
+    "mip_rel_gap": 0.0
+  },
+  "tests": {
+    "returncode": 0,
+    "log": "validation_tests.txt"
+  },
+  "tests_skipped": false,
+  "deviations": [],
+  "independent_blocks": 30,
+  "status": "complete",
+  "example": {
+    "seed": 0,
+    "n": 10
+  },
+  "node_order": "lexicographic (x,y); right then up edges",
+  "route_ties": "exact floating cost, then delay, then lexicographic IDs",
+  "global_ties": "no secondary objective; selected optimum reported; uniqueness not assumed",
+  "finished_utc": "2026-12-04T02:23:10.377377+00:00",
+  "graph_rows": 120,
+  "solution_rows": 480,
+  "effective_rows": 120,
+  "certified_solutions": 480,
+  "uncertified": []
+}

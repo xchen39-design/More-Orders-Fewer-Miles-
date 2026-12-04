@@ -1,0 +1,5027 @@
+{
+  "seed": 28,
+  "fingerprint": "4ad48653fc0825b0f310a5ac876aa8e721389ab12ef363a0fae8ab33095e796c",
+  "graphs": [
+    {
+      "seed": 28,
+      "n": 10,
+      "edge_count": 43,
+      "mean_degree": 8.6,
+      "edge_density": 0.9555555555555556,
+      "maximum_matching_size": 5,
+      "matching_ratio": 1.0,
+      "min_pair_trip_count": 5,
+      "clique_number": 8,
+      "clique_status": "exact_branch_and_bound",
+      "isolated_fraction": 0.0,
+      "feasible_size_1": 10,
+      "feasible_size_2": 43,
+      "feasible_size_3": 84,
+      "feasible_size_4": 81
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "edge_count": 180,
+      "mean_degree": 18.0,
+      "edge_density": 0.9473684210526315,
+      "maximum_matching_size": 10,
+      "matching_ratio": 1.0,
+      "min_pair_trip_count": 10,
+      "clique_number": 16,
+      "clique_status": "exact_branch_and_bound",
+      "isolated_fraction": 0.0,
+      "feasible_size_1": 20,
+      "feasible_size_2": 180,
+      "feasible_size_3": 722,
+      "feasible_size_4": 1444
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "edge_count": 405,
+      "mean_degree": 27.0,
+      "edge_density": 0.9310344827586207,
+      "maximum_matching_size": 15,
+      "matching_ratio": 1.0,
+      "min_pair_trip_count": 15,
+      "clique_number": 24,
+      "clique_status": "exact_branch_and_bound",
+      "isolated_fraction": 0.0,
+      "feasible_size_1": 30,
+      "feasible_size_2": 405,
+      "feasible_size_3": 2558,
+      "feasible_size_4": 8364
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "edge_count": 731,
+      "mean_degree": 36.55,
+      "edge_density": 0.9371794871794872,
+      "maximum_matching_size": 20,
+      "matching_ratio": 1.0,
+      "min_pair_trip_count": 20,
+      "clique_number": 32,
+      "clique_status": "exact_branch_and_bound",
+      "isolated_fraction": 0.0,
+      "feasible_size_1": 40,
+      "feasible_size_2": 731,
+      "feasible_size_3": 6255,
+      "feasible_size_4": 28563
+    }
+  ],
+  "solutions": [
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 1,
+      "candidate_count": 10,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "analytic_singletons",
+      "status": "exact_analytic",
+      "solve_time_s": 1.810002140700817e-05,
+      "C": 10.284585519291957,
+      "D": 0.0,
+      "J": 10.284585519291957,
+      "travel_total_min": 102.84585519291957,
+      "delay_total_min": 0.0,
+      "B_count": 10,
+      "average_actual_batch_size": 1.0,
+      "max_delay_min": 0.0,
+      "relative_objective_improvement": 0.0,
+      "relative_travel_savings": 0.0,
+      "marginal_objective_gain": null
+    },
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 2,
+      "candidate_count": 53,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "maximum_weight_matching",
+      "status": "exact_matching",
+      "solve_time_s": 0.0006370001938194036,
+      "C": 6.387527754123759,
+      "D": 0.018689912859252544,
+      "J": 6.406217666983013,
+      "travel_total_min": 63.875277541237594,
+      "delay_total_min": 0.18689912859252544,
+      "B_count": 5,
+      "average_actual_batch_size": 2.0,
+      "max_delay_min": 0.18689912859252455,
+      "relative_objective_improvement": 0.3771049251361518,
+      "relative_travel_savings": 0.3789221994272931,
+      "marginal_objective_gain": 3.878367852308944
+    },
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 3,
+      "candidate_count": 137,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 63.118510407425376,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 0.016276800073683262,
+      "C": 6.0471950253965865,
+      "D": 0.2646560153459512,
+      "J": 6.311851040742537,
+      "travel_total_min": 60.471950253965865,
+      "delay_total_min": 2.646560153459512,
+      "B_count": 5,
+      "average_actual_batch_size": 2.0,
+      "max_delay_min": 1.7889815354787642,
+      "relative_objective_improvement": 0.38628046517745546,
+      "relative_travel_savings": 0.41201373511327405,
+      "marginal_objective_gain": 0.09436662624047543
+    },
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 4,
+      "candidate_count": 218,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 57.93535019310431,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 0.015684499870985746,
+      "C": 4.614605444738603,
+      "D": 1.178929574571828,
+      "J": 5.793535019310431,
+      "travel_total_min": 46.146054447386035,
+      "delay_total_min": 11.78929574571828,
+      "B_count": 3,
+      "average_actual_batch_size": 3.3333333333333335,
+      "max_delay_min": 7.667893299859056,
+      "relative_objective_improvement": 0.4366778312608861,
+      "relative_travel_savings": 0.5513085640561336,
+      "marginal_objective_gain": 0.5183160214321063
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 1,
+      "candidate_count": 20,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "analytic_singletons",
+      "status": "exact_analytic",
+      "solve_time_s": 0.00011749984696507454,
+      "C": 10.30332564922199,
+      "D": 0.0,
+      "J": 10.30332564922199,
+      "travel_total_min": 206.06651298443978,
+      "delay_total_min": 0.0,
+      "B_count": 20,
+      "average_actual_batch_size": 1.0,
+      "max_delay_min": 0.0,
+      "relative_objective_improvement": 0.0,
+      "relative_travel_savings": 0.0,
+      "marginal_objective_gain": null
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 2,
+      "candidate_count": 200,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "maximum_weight_matching",
+      "status": "exact_matching",
+      "solve_time_s": 0.0033584998454898596,
+      "C": 6.346187731037885,
+      "D": 0.04694185107052973,
+      "J": 6.393129582108415,
+      "travel_total_min": 126.9237546207577,
+      "delay_total_min": 0.9388370214105946,
+      "B_count": 11,
+      "average_actual_batch_size": 1.8181818181818181,
+      "max_delay_min": 0.515959845822354,
+      "relative_objective_improvement": 0.3795081510802132,
+      "relative_travel_savings": 0.3840641413176056,
+      "marginal_objective_gain": 3.9101960671135743
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 3,
+      "candidate_count": 922,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 103.77939031530336,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 0.0658981001470238,
+      "C": 5.1215251902157855,
+      "D": 0.06744432554938376,
+      "J": 5.1889695157651685,
+      "travel_total_min": 102.4305038043157,
+      "delay_total_min": 1.348886510987675,
+      "B_count": 8,
+      "average_actual_batch_size": 2.5,
+      "max_delay_min": 0.6706794893882231,
+      "relative_objective_improvement": 0.49637916024162637,
+      "relative_travel_savings": 0.5029250394893113,
+      "marginal_objective_gain": 1.2041600663432463
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 4,
+      "candidate_count": 2366,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 89.62235697147628,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 0.1258238998707384,
+      "C": 4.152241501644241,
+      "D": 0.3288763469295735,
+      "J": 4.481117848573815,
+      "travel_total_min": 83.04483003288482,
+      "delay_total_min": 6.57752693859147,
+      "B_count": 6,
+      "average_actual_batch_size": 3.3333333333333335,
+      "max_delay_min": 2.0581295767816883,
+      "relative_objective_improvement": 0.5650804409048076,
+      "relative_travel_savings": 0.5969998772233527,
+      "marginal_objective_gain": 0.7078516671913535
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 1,
+      "candidate_count": 30,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "analytic_singletons",
+      "status": "exact_analytic",
+      "solve_time_s": 0.0005069999024271965,
+      "C": 10.89331792332879,
+      "D": 0.0,
+      "J": 10.89331792332879,
+      "travel_total_min": 326.79953769986366,
+      "delay_total_min": 0.0,
+      "B_count": 30,
+      "average_actual_batch_size": 1.0,
+      "max_delay_min": 0.0,
+      "relative_objective_improvement": 0.0,
+      "relative_travel_savings": 0.0,
+      "marginal_objective_gain": null
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 2,
+      "candidate_count": 435,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "maximum_weight_matching",
+      "status": "exact_matching",
+      "solve_time_s": 0.008019600063562393,
+      "C": 6.152614647807331,
+      "D": 0.04574281415057745,
+      "J": 6.198357461957909,
+      "travel_total_min": 184.57843943421994,
+      "delay_total_min": 1.3722844245173236,
+      "B_count": 15,
+      "average_actual_batch_size": 2.0,
+      "max_delay_min": 0.515959845822354,
+      "relative_objective_improvement": 0.43099453209901273,
+      "relative_travel_savings": 0.4351936947850311,
+      "marginal_objective_gain": 4.69496046137088
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 3,
+      "candidate_count": 2993,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 152.3716540170297,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 0.4170697999652475,
+      "C": 4.750363040861486,
+      "D": 0.32869209303950436,
+      "J": 5.07905513390099,
+      "travel_total_min": 142.51089122584457,
+      "delay_total_min": 9.860762791185131,
+      "B_count": 11,
+      "average_actual_batch_size": 2.727272727272727,
+      "max_delay_min": 4.097071807213096,
+      "relative_objective_improvement": 0.5337458091603253,
+      "relative_travel_savings": 0.5639195445963936,
+      "marginal_objective_gain": 1.1193023280569188
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 4,
+      "candidate_count": 11357,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 128.5300698893167,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 1.469721799949184,
+      "C": 3.911036809068506,
+      "D": 0.37329885390871753,
+      "J": 4.284335662977224,
+      "travel_total_min": 117.33110427205519,
+      "delay_total_min": 11.198965617261527,
+      "B_count": 8,
+      "average_actual_batch_size": 3.75,
+      "max_delay_min": 2.6544299791114296,
+      "relative_objective_improvement": 0.6067005761576072,
+      "relative_travel_savings": 0.6409691852752455,
+      "marginal_objective_gain": 0.7947194709237664
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 1,
+      "candidate_count": 40,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "analytic_singletons",
+      "status": "exact_analytic",
+      "solve_time_s": 0.0018603000789880753,
+      "C": 10.805286347782367,
+      "D": 0.0,
+      "J": 10.805286347782367,
+      "travel_total_min": 432.21145391129465,
+      "delay_total_min": 0.0,
+      "B_count": 40,
+      "average_actual_batch_size": 1.0,
+      "max_delay_min": 0.0,
+      "relative_objective_improvement": 0.0,
+      "relative_travel_savings": 0.0,
+      "marginal_objective_gain": null
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 2,
+      "candidate_count": 771,
+      "solver_status": 0,
+      "mip_gap": null,
+      "dual_bound": null,
+      "solver_message": "",
+      "certified": true,
+      "method": "maximum_weight_matching",
+      "status": "exact_matching",
+      "solve_time_s": 0.019502799957990646,
+      "C": 6.001388371240909,
+      "D": 0.09414527589474259,
+      "J": 6.095533647135651,
+      "travel_total_min": 240.05553484963636,
+      "delay_total_min": 3.7658110357897034,
+      "B_count": 20,
+      "average_actual_batch_size": 2.0,
+      "max_delay_min": 1.9544299768632518,
+      "relative_objective_improvement": 0.43587486245686824,
+      "relative_travel_savings": 0.4445877528759236,
+      "marginal_objective_gain": 4.709752700646716
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 3,
+      "candidate_count": 7026,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 187.01130051976708,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 0.7334473000373691,
+      "C": 4.522201947900888,
+      "D": 0.15308056509328888,
+      "J": 4.675282512994178,
+      "travel_total_min": 180.88807791603554,
+      "delay_total_min": 6.123222603731556,
+      "B_count": 14,
+      "average_actual_batch_size": 2.857142857142857,
+      "max_delay_min": 1.529285506719238,
+      "relative_objective_improvement": 0.5673152600945449,
+      "relative_travel_savings": 0.5814824519824959,
+      "marginal_objective_gain": 1.4202511341414734
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 4,
+      "candidate_count": 35589,
+      "solver_status": 0,
+      "mip_gap": 0.0,
+      "dual_bound": 161.9013651463236,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "certified": true,
+      "method": "scipy_milp_highs",
+      "status": "solver_certified_optimal",
+      "solve_time_s": 11.465122900204733,
+      "C": 3.8038508043560824,
+      "D": 0.24368332430200929,
+      "J": 4.047534128658091,
+      "travel_total_min": 152.1540321742433,
+      "delay_total_min": 9.747332972080372,
+      "B_count": 11,
+      "average_actual_batch_size": 3.6363636363636362,
+      "max_delay_min": 2.0726874011869656,
+      "relative_objective_improvement": 0.6254116736583487,
+      "relative_travel_savings": 0.6479639056361732,
+      "marginal_objective_gain": 0.6277483843360869
+    }
+  ],
+  "routes": [
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 1,
+      "status": "exact_analytic",
+      "batches": [
+        {
+          "ids": [
+            0
+          ],
+          "route": [
+            0
+          ],
+          "arrivals": [
+            3.8707789787656814
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.741557957531363,
+          "total_delay": 0.0,
+          "cost": 7.741557957531363
+        },
+        {
+          "ids": [
+            1
+          ],
+          "route": [
+            1
+          ],
+          "arrivals": [
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2
+          ],
+          "route": [
+            2
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            3
+          ],
+          "route": [
+            3
+          ],
+          "arrivals": [
+            6.755378775684853
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4
+          ],
+          "route": [
+            4
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            5
+          ],
+          "route": [
+            5
+          ],
+          "arrivals": [
+            3.9141156731688405
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.828231346337681,
+          "total_delay": 0.0,
+          "cost": 7.828231346337681
+        },
+        {
+          "ids": [
+            6
+          ],
+          "route": [
+            6
+          ],
+          "arrivals": [
+            3.0842053159199336
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.168410631839867,
+          "total_delay": 0.0,
+          "cost": 6.168410631839867
+        },
+        {
+          "ids": [
+            7
+          ],
+          "route": [
+            7
+          ],
+          "arrivals": [
+            6.861248706693659
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.72249741338732,
+          "total_delay": 0.0,
+          "cost": 13.72249741338732
+        },
+        {
+          "ids": [
+            8
+          ],
+          "route": [
+            8
+          ],
+          "arrivals": [
+            4.787845597779287
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.575691195558573,
+          "total_delay": 0.0,
+          "cost": 9.575691195558573
+        },
+        {
+          "ids": [
+            9
+          ],
+          "route": [
+            9
+          ],
+          "arrivals": [
+            5.81888831989032
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 2,
+      "status": "exact_matching",
+      "batches": [
+        {
+          "ids": [
+            0,
+            4
+          ],
+          "route": [
+            0,
+            4
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            7.503495764605473
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16
+          ],
+          "travel": 15.006991529210946,
+          "total_delay": 8.881784197001252e-16,
+          "cost": 15.006991529210946
+        },
+        {
+          "ids": [
+            1,
+            5
+          ],
+          "route": [
+            5,
+            1
+          ],
+          "arrivals": [
+            3.9141156731688405,
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2,
+            7
+          ],
+          "route": [
+            2,
+            7
+          ],
+          "arrivals": [
+            3.921792824503512,
+            6.861248706693658
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 13.722497413387318,
+          "total_delay": 0.0,
+          "cost": 13.722497413387318
+        },
+        {
+          "ids": [
+            3,
+            6
+          ],
+          "route": [
+            6,
+            3
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            6.942277904277377
+          ],
+          "delays": [
+            0.0,
+            0.18689912859252455
+          ],
+          "travel": 13.69765667996223,
+          "total_delay": 0.18689912859252455,
+          "cost": 13.884555808554754
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "route": [
+            8,
+            9
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 3,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            0
+          ],
+          "route": [
+            0
+          ],
+          "arrivals": [
+            3.8707789787656814
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.741557957531363,
+          "total_delay": 0.0,
+          "cost": 7.741557957531363
+        },
+        {
+          "ids": [
+            2
+          ],
+          "route": [
+            2
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            3,
+            6
+          ],
+          "route": [
+            6,
+            3
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            6.942277904277377
+          ],
+          "delays": [
+            0.0,
+            0.18689912859252455
+          ],
+          "travel": 13.69765667996223,
+          "total_delay": 0.18689912859252455,
+          "cost": 13.884555808554754
+        },
+        {
+          "ids": [
+            1,
+            4,
+            5
+          ],
+          "route": [
+            5,
+            1,
+            4
+          ],
+          "arrivals": [
+            3.9141156731688405,
+            4.9051776394482305,
+            8.174175253993695
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.6706794893882231
+          ],
+          "travel": 15.677671018599167,
+          "total_delay": 0.6706794893882231,
+          "cost": 16.34835050798739
+        },
+        {
+          "ids": [
+            7,
+            8,
+            9
+          ],
+          "route": [
+            8,
+            9,
+            7
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032,
+            8.650230242172423
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.7889815354787642
+          ],
+          "travel": 15.511478948866083,
+          "total_delay": 1.7889815354787642,
+          "cost": 17.300460484344846
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 10,
+      "k": 4,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            0,
+            4
+          ],
+          "route": [
+            0,
+            4
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            7.503495764605473
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16
+          ],
+          "travel": 15.006991529210946,
+          "total_delay": 8.881784197001252e-16,
+          "cost": 15.006991529210946
+        },
+        {
+          "ids": [
+            1,
+            3,
+            5,
+            6
+          ],
+          "route": [
+            6,
+            5,
+            1,
+            3
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.021912919389418,
+            5.012974885668808,
+            8.872205193624154
+          ],
+          "delays": [
+            0.0,
+            0.10779724622057785,
+            0.10779724622057785,
+            2.1168264179393015
+          ],
+          "travel": 15.627583969309008,
+          "total_delay": 2.332420910380457,
+          "cost": 17.960004879689464
+        },
+        {
+          "ids": [
+            2,
+            7,
+            8,
+            9
+          ],
+          "route": [
+            8,
+            9,
+            7,
+            2
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032,
+            8.650230242172423,
+            11.589686124362569
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.7889815354787642,
+            7.667893299859056
+          ],
+          "travel": 15.511478948866081,
+          "total_delay": 9.456874835337821,
+          "cost": 24.968353784203902
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 1,
+      "status": "exact_analytic",
+      "batches": [
+        {
+          "ids": [
+            0
+          ],
+          "route": [
+            0
+          ],
+          "arrivals": [
+            3.8707789787656814
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.741557957531363,
+          "total_delay": 0.0,
+          "cost": 7.741557957531363
+        },
+        {
+          "ids": [
+            1
+          ],
+          "route": [
+            1
+          ],
+          "arrivals": [
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2
+          ],
+          "route": [
+            2
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            3
+          ],
+          "route": [
+            3
+          ],
+          "arrivals": [
+            6.755378775684853
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4
+          ],
+          "route": [
+            4
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            5
+          ],
+          "route": [
+            5
+          ],
+          "arrivals": [
+            3.9141156731688405
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.828231346337681,
+          "total_delay": 0.0,
+          "cost": 7.828231346337681
+        },
+        {
+          "ids": [
+            6
+          ],
+          "route": [
+            6
+          ],
+          "arrivals": [
+            3.0842053159199336
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.168410631839867,
+          "total_delay": 0.0,
+          "cost": 6.168410631839867
+        },
+        {
+          "ids": [
+            7
+          ],
+          "route": [
+            7
+          ],
+          "arrivals": [
+            6.861248706693659
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.72249741338732,
+          "total_delay": 0.0,
+          "cost": 13.72249741338732
+        },
+        {
+          "ids": [
+            8
+          ],
+          "route": [
+            8
+          ],
+          "arrivals": [
+            4.787845597779287
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.575691195558573,
+          "total_delay": 0.0,
+          "cost": 9.575691195558573
+        },
+        {
+          "ids": [
+            9
+          ],
+          "route": [
+            9
+          ],
+          "arrivals": [
+            5.81888831989032
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        },
+        {
+          "ids": [
+            10
+          ],
+          "route": [
+            10
+          ],
+          "arrivals": [
+            6.380471533406451
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 12.760943066812901,
+          "total_delay": 0.0,
+          "cost": 12.760943066812901
+        },
+        {
+          "ids": [
+            11
+          ],
+          "route": [
+            11
+          ],
+          "arrivals": [
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            12
+          ],
+          "route": [
+            12
+          ],
+          "arrivals": [
+            5.714354047898726
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.42870809579745,
+          "total_delay": 0.0,
+          "cost": 11.42870809579745
+        },
+        {
+          "ids": [
+            13
+          ],
+          "route": [
+            13
+          ],
+          "arrivals": [
+            5.741615400805593
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.483230801611185,
+          "total_delay": 0.0,
+          "cost": 11.483230801611185
+        },
+        {
+          "ids": [
+            14
+          ],
+          "route": [
+            14
+          ],
+          "arrivals": [
+            6.581100784486104
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.162201568972208,
+          "total_delay": 0.0,
+          "cost": 13.162201568972208
+        },
+        {
+          "ids": [
+            15
+          ],
+          "route": [
+            15
+          ],
+          "arrivals": [
+            4.9664325079427085
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.932865015885419,
+          "total_delay": 0.0,
+          "cost": 9.932865015885419
+        },
+        {
+          "ids": [
+            16
+          ],
+          "route": [
+            16
+          ],
+          "arrivals": [
+            3.110204849310693
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.220409698621385,
+          "total_delay": 0.0,
+          "cost": 6.220409698621385
+        },
+        {
+          "ids": [
+            17
+          ],
+          "route": [
+            17
+          ],
+          "arrivals": [
+            4.10674328768733
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 8.21348657537466,
+          "total_delay": 0.0,
+          "cost": 8.21348657537466
+        },
+        {
+          "ids": [
+            18
+          ],
+          "route": [
+            18
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            19
+          ],
+          "route": [
+            19
+          ],
+          "arrivals": [
+            4.697465445558014
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.39493089111603,
+          "total_delay": 0.0,
+          "cost": 9.39493089111603
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 2,
+      "status": "exact_matching",
+      "batches": [
+        {
+          "ids": [
+            0,
+            10
+          ],
+          "route": [
+            0,
+            10
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            6.3804715334064515
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16
+          ],
+          "travel": 12.760943066812903,
+          "total_delay": 8.881784197001252e-16,
+          "cost": 12.760943066812903
+        },
+        {
+          "ids": [
+            1,
+            5
+          ],
+          "route": [
+            5,
+            1
+          ],
+          "arrivals": [
+            3.9141156731688405,
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2,
+            7
+          ],
+          "route": [
+            2,
+            7
+          ],
+          "arrivals": [
+            3.921792824503512,
+            6.861248706693658
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 13.722497413387318,
+          "total_delay": 0.0,
+          "cost": 13.722497413387318
+        },
+        {
+          "ids": [
+            3,
+            13
+          ],
+          "route": [
+            13,
+            3
+          ],
+          "arrivals": [
+            5.741615400805593,
+            6.755378775684853
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4,
+            18
+          ],
+          "route": [
+            4,
+            18
+          ],
+          "arrivals": [
+            7.503495764605472,
+            7.503495764605472
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            6,
+            15
+          ],
+          "route": [
+            6,
+            15
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.966432507942709
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16
+          ],
+          "travel": 9.932865015885419,
+          "total_delay": 8.881784197001252e-16,
+          "cost": 9.932865015885419
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "route": [
+            8,
+            9
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        },
+        {
+          "ids": [
+            12,
+            17
+          ],
+          "route": [
+            17,
+            12
+          ],
+          "arrivals": [
+            4.10674328768733,
+            6.23031389372108
+          ],
+          "delays": [
+            0.0,
+            0.515959845822354
+          ],
+          "travel": 11.944667941619805,
+          "total_delay": 0.515959845822354,
+          "cost": 12.46062778744216
+        },
+        {
+          "ids": [
+            14,
+            16
+          ],
+          "route": [
+            16,
+            14
+          ],
+          "arrivals": [
+            3.110204849310693,
+            7.003977960074343
+          ],
+          "delays": [
+            0.0,
+            0.4228771755882388
+          ],
+          "travel": 13.585078744560448,
+          "total_delay": 0.4228771755882388,
+          "cost": 14.007955920148687
+        },
+        {
+          "ids": [
+            11
+          ],
+          "route": [
+            11
+          ],
+          "arrivals": [
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            19
+          ],
+          "route": [
+            19
+          ],
+          "arrivals": [
+            4.697465445558014
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.39493089111603,
+          "total_delay": 0.0,
+          "cost": 9.39493089111603
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 3,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            14
+          ],
+          "route": [
+            14
+          ],
+          "arrivals": [
+            6.581100784486104
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.162201568972208,
+          "total_delay": 0.0,
+          "cost": 13.162201568972208
+        },
+        {
+          "ids": [
+            6,
+            15
+          ],
+          "route": [
+            6,
+            15
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.966432507942709
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16
+          ],
+          "travel": 9.932865015885419,
+          "total_delay": 8.881784197001252e-16,
+          "cost": 9.932865015885419
+        },
+        {
+          "ids": [
+            12,
+            17
+          ],
+          "route": [
+            17,
+            12
+          ],
+          "arrivals": [
+            4.10674328768733,
+            6.23031389372108
+          ],
+          "delays": [
+            0.0,
+            0.515959845822354
+          ],
+          "travel": 11.944667941619805,
+          "total_delay": 0.515959845822354,
+          "cost": 12.46062778744216
+        },
+        {
+          "ids": [
+            0,
+            4,
+            18
+          ],
+          "route": [
+            0,
+            4,
+            18
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            7.503495764605473,
+            7.503495764605473
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16,
+            8.881784197001252e-16
+          ],
+          "travel": 15.006991529210946,
+          "total_delay": 1.7763568394002505e-15,
+          "cost": 15.006991529210948
+        },
+        {
+          "ids": [
+            1,
+            5,
+            10
+          ],
+          "route": [
+            5,
+            1,
+            10
+          ],
+          "arrivals": [
+            3.9141156731688405,
+            4.9051776394482305,
+            7.051151022794674
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.6706794893882231
+          ],
+          "travel": 13.431622556201123,
+          "total_delay": 0.6706794893882231,
+          "cost": 14.102302045589347
+        },
+        {
+          "ids": [
+            2,
+            7,
+            16
+          ],
+          "route": [
+            16,
+            2,
+            7
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418,
+            6.8672869320975645
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972,
+            0.006038225403905528
+          ],
+          "travel": 13.728535638791225,
+          "total_delay": 0.0120764508078115,
+          "cost": 13.740612089599036
+        },
+        {
+          "ids": [
+            3,
+            13,
+            19
+          ],
+          "route": [
+            19,
+            13,
+            3
+          ],
+          "arrivals": [
+            4.697465445558014,
+            5.8167007632902346,
+            6.830464138169495
+          ],
+          "delays": [
+            0.0,
+            0.07508536248464193,
+            0.07508536248464193
+          ],
+          "travel": 13.585842913854348,
+          "total_delay": 0.15017072496928385,
+          "cost": 13.736013638823632
+        },
+        {
+          "ids": [
+            8,
+            9,
+            11
+          ],
+          "route": [
+            11,
+            8,
+            9
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            4.787845597779286,
+            5.818888319890318
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 11.637776639780636,
+          "total_delay": 0.0,
+          "cost": 11.637776639780636
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 20,
+      "k": 4,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            12,
+            17
+          ],
+          "route": [
+            17,
+            12
+          ],
+          "arrivals": [
+            4.10674328768733,
+            6.23031389372108
+          ],
+          "delays": [
+            0.0,
+            0.515959845822354
+          ],
+          "travel": 11.944667941619805,
+          "total_delay": 0.515959845822354,
+          "cost": 12.46062778744216
+        },
+        {
+          "ids": [
+            2,
+            14,
+            16
+          ],
+          "route": [
+            16,
+            2,
+            14
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418,
+            8.639230361267792
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972,
+            2.0581295767816883
+          ],
+          "travel": 15.220331145753896,
+          "total_delay": 2.0641678021855943,
+          "cost": 17.28449894793949
+        },
+        {
+          "ids": [
+            3,
+            13,
+            19
+          ],
+          "route": [
+            19,
+            13,
+            3
+          ],
+          "arrivals": [
+            4.697465445558014,
+            5.8167007632902346,
+            6.830464138169495
+          ],
+          "delays": [
+            0.0,
+            0.07508536248464193,
+            0.07508536248464193
+          ],
+          "travel": 13.585842913854348,
+          "total_delay": 0.15017072496928385,
+          "cost": 13.736013638823632
+        },
+        {
+          "ids": [
+            0,
+            4,
+            10,
+            18
+          ],
+          "route": [
+            0,
+            10,
+            4,
+            18
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            6.3804715334064515,
+            7.503495764605473,
+            7.503495764605473
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16,
+            8.881784197001252e-16,
+            8.881784197001252e-16
+          ],
+          "travel": 15.006991529210946,
+          "total_delay": 2.6645352591003757e-15,
+          "cost": 15.00699152921095
+        },
+        {
+          "ids": [
+            1,
+            5,
+            6,
+            15
+          ],
+          "route": [
+            6,
+            5,
+            1,
+            15
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.021912919389418,
+            5.012974885668808,
+            6.809085045637024
+          ],
+          "delays": [
+            0.0,
+            0.10779724622057785,
+            0.10779724622057785,
+            1.842652537694316
+          ],
+          "travel": 11.775517553579734,
+          "total_delay": 2.0582470301354716,
+          "cost": 13.833764583715205
+        },
+        {
+          "ids": [
+            7,
+            8,
+            9,
+            11
+          ],
+          "route": [
+            11,
+            8,
+            9,
+            7
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            4.787845597779286,
+            5.818888319890318,
+            8.650230242172423
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            1.7889815354787642
+          ],
+          "travel": 15.511478948866083,
+          "total_delay": 1.7889815354787642,
+          "cost": 17.300460484344846
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 1,
+      "status": "exact_analytic",
+      "batches": [
+        {
+          "ids": [
+            0
+          ],
+          "route": [
+            0
+          ],
+          "arrivals": [
+            3.8707789787656814
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.741557957531363,
+          "total_delay": 0.0,
+          "cost": 7.741557957531363
+        },
+        {
+          "ids": [
+            1
+          ],
+          "route": [
+            1
+          ],
+          "arrivals": [
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2
+          ],
+          "route": [
+            2
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            3
+          ],
+          "route": [
+            3
+          ],
+          "arrivals": [
+            6.755378775684853
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4
+          ],
+          "route": [
+            4
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            5
+          ],
+          "route": [
+            5
+          ],
+          "arrivals": [
+            3.9141156731688405
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.828231346337681,
+          "total_delay": 0.0,
+          "cost": 7.828231346337681
+        },
+        {
+          "ids": [
+            6
+          ],
+          "route": [
+            6
+          ],
+          "arrivals": [
+            3.0842053159199336
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.168410631839867,
+          "total_delay": 0.0,
+          "cost": 6.168410631839867
+        },
+        {
+          "ids": [
+            7
+          ],
+          "route": [
+            7
+          ],
+          "arrivals": [
+            6.861248706693659
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.72249741338732,
+          "total_delay": 0.0,
+          "cost": 13.72249741338732
+        },
+        {
+          "ids": [
+            8
+          ],
+          "route": [
+            8
+          ],
+          "arrivals": [
+            4.787845597779287
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.575691195558573,
+          "total_delay": 0.0,
+          "cost": 9.575691195558573
+        },
+        {
+          "ids": [
+            9
+          ],
+          "route": [
+            9
+          ],
+          "arrivals": [
+            5.81888831989032
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        },
+        {
+          "ids": [
+            10
+          ],
+          "route": [
+            10
+          ],
+          "arrivals": [
+            6.380471533406451
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 12.760943066812901,
+          "total_delay": 0.0,
+          "cost": 12.760943066812901
+        },
+        {
+          "ids": [
+            11
+          ],
+          "route": [
+            11
+          ],
+          "arrivals": [
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            12
+          ],
+          "route": [
+            12
+          ],
+          "arrivals": [
+            5.714354047898726
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.42870809579745,
+          "total_delay": 0.0,
+          "cost": 11.42870809579745
+        },
+        {
+          "ids": [
+            13
+          ],
+          "route": [
+            13
+          ],
+          "arrivals": [
+            5.741615400805593
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.483230801611185,
+          "total_delay": 0.0,
+          "cost": 11.483230801611185
+        },
+        {
+          "ids": [
+            14
+          ],
+          "route": [
+            14
+          ],
+          "arrivals": [
+            6.581100784486104
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.162201568972208,
+          "total_delay": 0.0,
+          "cost": 13.162201568972208
+        },
+        {
+          "ids": [
+            15
+          ],
+          "route": [
+            15
+          ],
+          "arrivals": [
+            4.9664325079427085
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.932865015885419,
+          "total_delay": 0.0,
+          "cost": 9.932865015885419
+        },
+        {
+          "ids": [
+            16
+          ],
+          "route": [
+            16
+          ],
+          "arrivals": [
+            3.110204849310693
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.220409698621385,
+          "total_delay": 0.0,
+          "cost": 6.220409698621385
+        },
+        {
+          "ids": [
+            17
+          ],
+          "route": [
+            17
+          ],
+          "arrivals": [
+            4.10674328768733
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 8.21348657537466,
+          "total_delay": 0.0,
+          "cost": 8.21348657537466
+        },
+        {
+          "ids": [
+            18
+          ],
+          "route": [
+            18
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            19
+          ],
+          "route": [
+            19
+          ],
+          "arrivals": [
+            4.697465445558014
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.39493089111603,
+          "total_delay": 0.0,
+          "cost": 9.39493089111603
+        },
+        {
+          "ids": [
+            20
+          ],
+          "route": [
+            20
+          ],
+          "arrivals": [
+            4.360621414028406
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 8.721242828056813,
+          "total_delay": 0.0,
+          "cost": 8.721242828056813
+        },
+        {
+          "ids": [
+            21
+          ],
+          "route": [
+            21
+          ],
+          "arrivals": [
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            22
+          ],
+          "route": [
+            22
+          ],
+          "arrivals": [
+            9.064288551703395
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 18.12857710340679,
+          "total_delay": 0.0,
+          "cost": 18.12857710340679
+        },
+        {
+          "ids": [
+            23
+          ],
+          "route": [
+            23
+          ],
+          "arrivals": [
+            8.302501147586678
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 16.605002295173357,
+          "total_delay": 0.0,
+          "cost": 16.605002295173357
+        },
+        {
+          "ids": [
+            24
+          ],
+          "route": [
+            24
+          ],
+          "arrivals": [
+            3.7606912589988335
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.521382517997667,
+          "total_delay": 0.0,
+          "cost": 7.521382517997667
+        },
+        {
+          "ids": [
+            25
+          ],
+          "route": [
+            25
+          ],
+          "arrivals": [
+            8.302501147586678
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 16.605002295173357,
+          "total_delay": 0.0,
+          "cost": 16.605002295173357
+        },
+        {
+          "ids": [
+            26
+          ],
+          "route": [
+            26
+          ],
+          "arrivals": [
+            6.566140083639157
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.132280167278314,
+          "total_delay": 0.0,
+          "cost": 13.132280167278314
+        },
+        {
+          "ids": [
+            27
+          ],
+          "route": [
+            27
+          ],
+          "arrivals": [
+            7.397996558819169
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 14.795993117638337,
+          "total_delay": 0.0,
+          "cost": 14.795993117638337
+        },
+        {
+          "ids": [
+            28
+          ],
+          "route": [
+            28
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            29
+          ],
+          "route": [
+            29
+          ],
+          "arrivals": [
+            5.881534096787098
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.763068193574195,
+          "total_delay": 0.0,
+          "cost": 11.763068193574195
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 2,
+      "status": "exact_matching",
+      "batches": [
+        {
+          "ids": [
+            0,
+            10
+          ],
+          "route": [
+            0,
+            10
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            6.3804715334064515
+          ],
+          "delays": [
+            0.0,
+            8.881784197001252e-16
+          ],
+          "travel": 12.760943066812903,
+          "total_delay": 8.881784197001252e-16,
+          "cost": 12.760943066812903
+        },
+        {
+          "ids": [
+            1,
+            22
+          ],
+          "route": [
+            1,
+            22
+          ],
+          "arrivals": [
+            4.9051776394482305,
+            9.365979308877831
+          ],
+          "delays": [
+            0.0,
+            0.30169075717443583
+          ],
+          "travel": 18.430267860581225,
+          "total_delay": 0.30169075717443583,
+          "cost": 18.73195861775566
+        },
+        {
+          "ids": [
+            2,
+            16
+          ],
+          "route": [
+            16,
+            2
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972
+          ],
+          "travel": 7.849623874410931,
+          "total_delay": 0.006038225403905972,
+          "cost": 7.855662099814836
+        },
+        {
+          "ids": [
+            3,
+            13
+          ],
+          "route": [
+            13,
+            3
+          ],
+          "arrivals": [
+            5.741615400805593,
+            6.755378775684853
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4,
+            18
+          ],
+          "route": [
+            4,
+            18
+          ],
+          "arrivals": [
+            7.503495764605472,
+            7.503495764605472
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            5,
+            6
+          ],
+          "route": [
+            6,
+            5
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.021912919389418
+          ],
+          "delays": [
+            0.0,
+            0.10779724622057785
+          ],
+          "travel": 7.936028592558259,
+          "total_delay": 0.10779724622057785,
+          "cost": 8.043825838778837
+        },
+        {
+          "ids": [
+            7,
+            28
+          ],
+          "route": [
+            28,
+            7
+          ],
+          "arrivals": [
+            3.921792824503512,
+            6.861248706693658
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 13.722497413387318,
+          "total_delay": 0.0,
+          "cost": 13.722497413387318
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "route": [
+            8,
+            9
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        },
+        {
+          "ids": [
+            11,
+            21
+          ],
+          "route": [
+            11,
+            21
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            12,
+            17
+          ],
+          "route": [
+            17,
+            12
+          ],
+          "arrivals": [
+            4.10674328768733,
+            6.23031389372108
+          ],
+          "delays": [
+            0.0,
+            0.515959845822354
+          ],
+          "travel": 11.944667941619805,
+          "total_delay": 0.515959845822354,
+          "cost": 12.46062778744216
+        },
+        {
+          "ids": [
+            14,
+            20
+          ],
+          "route": [
+            20,
+            14
+          ],
+          "arrivals": [
+            4.360621414028406,
+            6.9336198206213755
+          ],
+          "delays": [
+            0.0,
+            0.3525190361352717
+          ],
+          "travel": 13.514720605107481,
+          "total_delay": 0.3525190361352717,
+          "cost": 13.867239641242753
+        },
+        {
+          "ids": [
+            15,
+            29
+          ],
+          "route": [
+            15,
+            29
+          ],
+          "arrivals": [
+            4.9664325079427085,
+            5.969813410547875
+          ],
+          "delays": [
+            0.0,
+            0.08827931376077736
+          ],
+          "travel": 11.851347507334973,
+          "total_delay": 0.08827931376077736,
+          "cost": 11.93962682109575
+        },
+        {
+          "ids": [
+            19,
+            24
+          ],
+          "route": [
+            24,
+            19
+          ],
+          "arrivals": [
+            3.7606912589988335,
+            4.697465445558014
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 9.39493089111603,
+          "total_delay": 0.0,
+          "cost": 9.39493089111603
+        },
+        {
+          "ids": [
+            23,
+            25
+          ],
+          "route": [
+            23,
+            25
+          ],
+          "arrivals": [
+            8.302501147586678,
+            8.302501147586678
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 16.605002295173357,
+          "total_delay": 0.0,
+          "cost": 16.605002295173357
+        },
+        {
+          "ids": [
+            26,
+            27
+          ],
+          "route": [
+            26,
+            27
+          ],
+          "arrivals": [
+            6.566140083639157,
+            7.397996558819169
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 14.795993117638337,
+          "total_delay": 0.0,
+          "cost": 14.795993117638337
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 3,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            0
+          ],
+          "route": [
+            0
+          ],
+          "arrivals": [
+            3.8707789787656814
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.741557957531363,
+          "total_delay": 0.0,
+          "cost": 7.741557957531363
+        },
+        {
+          "ids": [
+            14,
+            20
+          ],
+          "route": [
+            20,
+            14
+          ],
+          "arrivals": [
+            4.360621414028406,
+            6.9336198206213755
+          ],
+          "delays": [
+            0.0,
+            0.3525190361352717
+          ],
+          "travel": 13.514720605107481,
+          "total_delay": 0.3525190361352717,
+          "cost": 13.867239641242753
+        },
+        {
+          "ids": [
+            1,
+            5,
+            6
+          ],
+          "route": [
+            6,
+            5,
+            1
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.021912919389418,
+            5.012974885668808
+          ],
+          "delays": [
+            0.0,
+            0.10779724622057785,
+            0.10779724622057785
+          ],
+          "travel": 9.918152525117037,
+          "total_delay": 0.2155944924411557,
+          "cost": 10.133747017558193
+        },
+        {
+          "ids": [
+            2,
+            16,
+            28
+          ],
+          "route": [
+            16,
+            2,
+            28
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418,
+            3.927831049907418
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972,
+            0.006038225403905972
+          ],
+          "travel": 7.849623874410931,
+          "total_delay": 0.012076450807811945,
+          "cost": 7.8617003252187425
+        },
+        {
+          "ids": [
+            3,
+            19,
+            24
+          ],
+          "route": [
+            24,
+            19,
+            3
+          ],
+          "arrivals": [
+            3.7606912589988335,
+            4.697465445558014,
+            6.830464138169495
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.07508536248464193
+          ],
+          "travel": 13.585842913854348,
+          "total_delay": 0.07508536248464193,
+          "cost": 13.66092827633899
+        },
+        {
+          "ids": [
+            4,
+            10,
+            18
+          ],
+          "route": [
+            10,
+            4,
+            18
+          ],
+          "arrivals": [
+            6.380471533406451,
+            7.503495764605472,
+            7.503495764605472
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            7,
+            8,
+            9
+          ],
+          "route": [
+            8,
+            9,
+            7
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032,
+            8.650230242172423
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.7889815354787642
+          ],
+          "travel": 15.511478948866083,
+          "total_delay": 1.7889815354787642,
+          "cost": 17.300460484344846
+        },
+        {
+          "ids": [
+            11,
+            12,
+            17
+          ],
+          "route": [
+            11,
+            12,
+            17
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            6.080244488866676,
+            8.203815094900426
+          ],
+          "delays": [
+            0.0,
+            0.36589044096794954,
+            4.097071807213096
+          ],
+          "travel": 12.310558382587756,
+          "total_delay": 4.462962248181046,
+          "cost": 16.7735206307688
+        },
+        {
+          "ids": [
+            13,
+            15,
+            29
+          ],
+          "route": [
+            15,
+            29,
+            13
+          ],
+          "arrivals": [
+            4.9664325079427085,
+            5.969813410547875,
+            7.814302801992558
+          ],
+          "delays": [
+            0.0,
+            0.08827931376077736,
+            2.0726874011869656
+          ],
+          "travel": 13.55591820279815,
+          "total_delay": 2.160966714947743,
+          "cost": 15.716884917745894
+        },
+        {
+          "ids": [
+            21,
+            26,
+            27
+          ],
+          "route": [
+            21,
+            26,
+            27
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            6.767240969032491,
+            7.599097444212503
+          ],
+          "delays": [
+            0.0,
+            0.20110088539333404,
+            0.20110088539333404
+          ],
+          "travel": 14.997094003031672,
+          "total_delay": 0.4022017707866681,
+          "cost": 15.39929577381834
+        },
+        {
+          "ids": [
+            22,
+            23,
+            25
+          ],
+          "route": [
+            23,
+            25,
+            22
+          ],
+          "arrivals": [
+            8.302501147586678,
+            8.302501147586678,
+            9.454663731625425
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.39037517992202986
+          ],
+          "travel": 18.518952283328822,
+          "total_delay": 0.39037517992202986,
+          "cost": 18.909327463250854
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 30,
+      "k": 4,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            14,
+            20
+          ],
+          "route": [
+            20,
+            14
+          ],
+          "arrivals": [
+            4.360621414028406,
+            6.9336198206213755
+          ],
+          "delays": [
+            0.0,
+            0.3525190361352717
+          ],
+          "travel": 13.514720605107481,
+          "total_delay": 0.3525190361352717,
+          "cost": 13.867239641242753
+        },
+        {
+          "ids": [
+            0,
+            22,
+            23,
+            25
+          ],
+          "route": [
+            0,
+            23,
+            25,
+            22
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            8.302501147586678,
+            8.302501147586678,
+            9.454663731625425
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            0.39037517992202986
+          ],
+          "travel": 18.518952283328822,
+          "total_delay": 0.39037517992202986,
+          "cost": 18.909327463250854
+        },
+        {
+          "ids": [
+            1,
+            5,
+            15,
+            29
+          ],
+          "route": [
+            5,
+            1,
+            15,
+            29
+          ],
+          "arrivals": [
+            3.9141156731688405,
+            4.9051776394482305,
+            6.701287799416447,
+            7.704668702021613
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.734855291473738,
+            1.8231346052345154
+          ],
+          "travel": 13.58620279880871,
+          "total_delay": 3.5579898967082535,
+          "cost": 17.144192695516963
+        },
+        {
+          "ids": [
+            2,
+            7,
+            16,
+            28
+          ],
+          "route": [
+            16,
+            2,
+            28,
+            7
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418,
+            3.927831049907418,
+            6.8672869320975645
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972,
+            0.006038225403905972,
+            0.006038225403905528
+          ],
+          "travel": 13.728535638791225,
+          "total_delay": 0.018114676211717473,
+          "cost": 13.746650315002942
+        },
+        {
+          "ids": [
+            3,
+            13,
+            19,
+            24
+          ],
+          "route": [
+            24,
+            19,
+            13,
+            3
+          ],
+          "arrivals": [
+            3.7606912589988335,
+            4.697465445558014,
+            5.8167007632902346,
+            6.830464138169495
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.07508536248464193,
+            0.07508536248464193
+          ],
+          "travel": 13.585842913854348,
+          "total_delay": 0.15017072496928385,
+          "cost": 13.736013638823632
+        },
+        {
+          "ids": [
+            4,
+            6,
+            10,
+            18
+          ],
+          "route": [
+            6,
+            10,
+            4,
+            18
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            6.682130299829703,
+            7.805154531028725,
+            7.805154531028725
+          ],
+          "delays": [
+            0.0,
+            0.3016587664232526,
+            0.3016587664232526,
+            0.3016587664232526
+          ],
+          "travel": 15.308650295634198,
+          "total_delay": 0.9049762992697579,
+          "cost": 16.213626594903957
+        },
+        {
+          "ids": [
+            8,
+            9,
+            11,
+            21
+          ],
+          "route": [
+            11,
+            21,
+            8,
+            9
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            2.8084452740590145,
+            4.787845597779286,
+            5.818888319890318
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 11.637776639780636,
+          "total_delay": 0.0,
+          "cost": 11.637776639780636
+        },
+        {
+          "ids": [
+            12,
+            17,
+            26,
+            27
+          ],
+          "route": [
+            17,
+            12,
+            26,
+            27
+          ],
+          "arrivals": [
+            4.10674328768733,
+            6.23031389372108,
+            9.220570062750586,
+            10.052426537930598
+          ],
+          "delays": [
+            0.0,
+            0.515959845822354,
+            2.6544299791114288,
+            2.6544299791114296
+          ],
+          "travel": 17.450423096749766,
+          "total_delay": 5.824819804045212,
+          "cost": 23.27524290079498
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 1,
+      "status": "exact_analytic",
+      "batches": [
+        {
+          "ids": [
+            0
+          ],
+          "route": [
+            0
+          ],
+          "arrivals": [
+            3.8707789787656814
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.741557957531363,
+          "total_delay": 0.0,
+          "cost": 7.741557957531363
+        },
+        {
+          "ids": [
+            1
+          ],
+          "route": [
+            1
+          ],
+          "arrivals": [
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2
+          ],
+          "route": [
+            2
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            3
+          ],
+          "route": [
+            3
+          ],
+          "arrivals": [
+            6.755378775684853
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4
+          ],
+          "route": [
+            4
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            5
+          ],
+          "route": [
+            5
+          ],
+          "arrivals": [
+            3.9141156731688405
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.828231346337681,
+          "total_delay": 0.0,
+          "cost": 7.828231346337681
+        },
+        {
+          "ids": [
+            6
+          ],
+          "route": [
+            6
+          ],
+          "arrivals": [
+            3.0842053159199336
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.168410631839867,
+          "total_delay": 0.0,
+          "cost": 6.168410631839867
+        },
+        {
+          "ids": [
+            7
+          ],
+          "route": [
+            7
+          ],
+          "arrivals": [
+            6.861248706693659
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.72249741338732,
+          "total_delay": 0.0,
+          "cost": 13.72249741338732
+        },
+        {
+          "ids": [
+            8
+          ],
+          "route": [
+            8
+          ],
+          "arrivals": [
+            4.787845597779287
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.575691195558573,
+          "total_delay": 0.0,
+          "cost": 9.575691195558573
+        },
+        {
+          "ids": [
+            9
+          ],
+          "route": [
+            9
+          ],
+          "arrivals": [
+            5.81888831989032
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.63777663978064,
+          "total_delay": 0.0,
+          "cost": 11.63777663978064
+        },
+        {
+          "ids": [
+            10
+          ],
+          "route": [
+            10
+          ],
+          "arrivals": [
+            6.380471533406451
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 12.760943066812901,
+          "total_delay": 0.0,
+          "cost": 12.760943066812901
+        },
+        {
+          "ids": [
+            11
+          ],
+          "route": [
+            11
+          ],
+          "arrivals": [
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            12
+          ],
+          "route": [
+            12
+          ],
+          "arrivals": [
+            5.714354047898726
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.42870809579745,
+          "total_delay": 0.0,
+          "cost": 11.42870809579745
+        },
+        {
+          "ids": [
+            13
+          ],
+          "route": [
+            13
+          ],
+          "arrivals": [
+            5.741615400805593
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.483230801611185,
+          "total_delay": 0.0,
+          "cost": 11.483230801611185
+        },
+        {
+          "ids": [
+            14
+          ],
+          "route": [
+            14
+          ],
+          "arrivals": [
+            6.581100784486104
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.162201568972208,
+          "total_delay": 0.0,
+          "cost": 13.162201568972208
+        },
+        {
+          "ids": [
+            15
+          ],
+          "route": [
+            15
+          ],
+          "arrivals": [
+            4.9664325079427085
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.932865015885419,
+          "total_delay": 0.0,
+          "cost": 9.932865015885419
+        },
+        {
+          "ids": [
+            16
+          ],
+          "route": [
+            16
+          ],
+          "arrivals": [
+            3.110204849310693
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.220409698621385,
+          "total_delay": 0.0,
+          "cost": 6.220409698621385
+        },
+        {
+          "ids": [
+            17
+          ],
+          "route": [
+            17
+          ],
+          "arrivals": [
+            4.10674328768733
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 8.21348657537466,
+          "total_delay": 0.0,
+          "cost": 8.21348657537466
+        },
+        {
+          "ids": [
+            18
+          ],
+          "route": [
+            18
+          ],
+          "arrivals": [
+            7.503495764605472
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            19
+          ],
+          "route": [
+            19
+          ],
+          "arrivals": [
+            4.697465445558014
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.39493089111603,
+          "total_delay": 0.0,
+          "cost": 9.39493089111603
+        },
+        {
+          "ids": [
+            20
+          ],
+          "route": [
+            20
+          ],
+          "arrivals": [
+            4.360621414028406
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 8.721242828056813,
+          "total_delay": 0.0,
+          "cost": 8.721242828056813
+        },
+        {
+          "ids": [
+            21
+          ],
+          "route": [
+            21
+          ],
+          "arrivals": [
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            22
+          ],
+          "route": [
+            22
+          ],
+          "arrivals": [
+            9.064288551703395
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 18.12857710340679,
+          "total_delay": 0.0,
+          "cost": 18.12857710340679
+        },
+        {
+          "ids": [
+            23
+          ],
+          "route": [
+            23
+          ],
+          "arrivals": [
+            8.302501147586678
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 16.605002295173357,
+          "total_delay": 0.0,
+          "cost": 16.605002295173357
+        },
+        {
+          "ids": [
+            24
+          ],
+          "route": [
+            24
+          ],
+          "arrivals": [
+            3.7606912589988335
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.521382517997667,
+          "total_delay": 0.0,
+          "cost": 7.521382517997667
+        },
+        {
+          "ids": [
+            25
+          ],
+          "route": [
+            25
+          ],
+          "arrivals": [
+            8.302501147586678
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 16.605002295173357,
+          "total_delay": 0.0,
+          "cost": 16.605002295173357
+        },
+        {
+          "ids": [
+            26
+          ],
+          "route": [
+            26
+          ],
+          "arrivals": [
+            6.566140083639157
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 13.132280167278314,
+          "total_delay": 0.0,
+          "cost": 13.132280167278314
+        },
+        {
+          "ids": [
+            27
+          ],
+          "route": [
+            27
+          ],
+          "arrivals": [
+            7.397996558819169
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 14.795993117638337,
+          "total_delay": 0.0,
+          "cost": 14.795993117638337
+        },
+        {
+          "ids": [
+            28
+          ],
+          "route": [
+            28
+          ],
+          "arrivals": [
+            3.921792824503512
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.843585649007024,
+          "total_delay": 0.0,
+          "cost": 7.843585649007024
+        },
+        {
+          "ids": [
+            29
+          ],
+          "route": [
+            29
+          ],
+          "arrivals": [
+            5.881534096787098
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.763068193574195,
+          "total_delay": 0.0,
+          "cost": 11.763068193574195
+        },
+        {
+          "ids": [
+            30
+          ],
+          "route": [
+            30
+          ],
+          "arrivals": [
+            3.7606912589988335
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 7.521382517997667,
+          "total_delay": 0.0,
+          "cost": 7.521382517997667
+        },
+        {
+          "ids": [
+            31
+          ],
+          "route": [
+            31
+          ],
+          "arrivals": [
+            4.815199889269212
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.630399778538424,
+          "total_delay": 0.0,
+          "cost": 9.630399778538424
+        },
+        {
+          "ids": [
+            32
+          ],
+          "route": [
+            32
+          ],
+          "arrivals": [
+            3.1008403104997937
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.201680620999587,
+          "total_delay": 0.0,
+          "cost": 6.201680620999587
+        },
+        {
+          "ids": [
+            33
+          ],
+          "route": [
+            33
+          ],
+          "arrivals": [
+            8.693157276522053
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 17.386314553044105,
+          "total_delay": 0.0,
+          "cost": 17.386314553044105
+        },
+        {
+          "ids": [
+            34
+          ],
+          "route": [
+            34
+          ],
+          "arrivals": [
+            5.6402885179989095
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.280577035997819,
+          "total_delay": 0.0,
+          "cost": 11.280577035997819
+        },
+        {
+          "ids": [
+            35
+          ],
+          "route": [
+            35
+          ],
+          "arrivals": [
+            3.1008403104997937
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 6.201680620999587,
+          "total_delay": 0.0,
+          "cost": 6.201680620999587
+        },
+        {
+          "ids": [
+            36
+          ],
+          "route": [
+            36
+          ],
+          "arrivals": [
+            5.872112829983749
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 11.744225659967498,
+          "total_delay": 0.0,
+          "cost": 11.744225659967498
+        },
+        {
+          "ids": [
+            37
+          ],
+          "route": [
+            37
+          ],
+          "arrivals": [
+            4.972886335614553
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.945772671229106,
+          "total_delay": 0.0,
+          "cost": 9.945772671229106
+        },
+        {
+          "ids": [
+            38
+          ],
+          "route": [
+            38
+          ],
+          "arrivals": [
+            4.9664325079427085
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 9.932865015885419,
+          "total_delay": 0.0,
+          "cost": 9.932865015885419
+        },
+        {
+          "ids": [
+            39
+          ],
+          "route": [
+            39
+          ],
+          "arrivals": [
+            7.783508868385883
+          ],
+          "delays": [
+            0.0
+          ],
+          "travel": 15.567017736771767,
+          "total_delay": 0.0,
+          "cost": 15.567017736771767
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 2,
+      "status": "exact_matching",
+      "batches": [
+        {
+          "ids": [
+            0,
+            34
+          ],
+          "route": [
+            0,
+            34
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            5.6402885179989095
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 11.280577035997819,
+          "total_delay": 0.0,
+          "cost": 11.280577035997819
+        },
+        {
+          "ids": [
+            1,
+            5
+          ],
+          "route": [
+            5,
+            1
+          ],
+          "arrivals": [
+            3.9141156731688405,
+            4.9051776394482305
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 9.81035527889646,
+          "total_delay": 0.0,
+          "cost": 9.81035527889646
+        },
+        {
+          "ids": [
+            2,
+            16
+          ],
+          "route": [
+            16,
+            2
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972
+          ],
+          "travel": 7.849623874410931,
+          "total_delay": 0.006038225403905972,
+          "cost": 7.855662099814836
+        },
+        {
+          "ids": [
+            3,
+            13
+          ],
+          "route": [
+            13,
+            3
+          ],
+          "arrivals": [
+            5.741615400805593,
+            6.755378775684853
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 13.510757551369707,
+          "total_delay": 0.0,
+          "cost": 13.510757551369707
+        },
+        {
+          "ids": [
+            4,
+            18
+          ],
+          "route": [
+            4,
+            18
+          ],
+          "arrivals": [
+            7.503495764605472,
+            7.503495764605472
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            6,
+            19
+          ],
+          "route": [
+            6,
+            19
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.957776636768902
+          ],
+          "delays": [
+            0.0,
+            0.26031119121088775
+          ],
+          "travel": 9.655242082326916,
+          "total_delay": 0.26031119121088775,
+          "cost": 9.915553273537803
+        },
+        {
+          "ids": [
+            7,
+            39
+          ],
+          "route": [
+            7,
+            39
+          ],
+          "arrivals": [
+            6.861248706693659,
+            7.783508868385883
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 15.567017736771767,
+          "total_delay": 0.0,
+          "cost": 15.567017736771767
+        },
+        {
+          "ids": [
+            8,
+            28
+          ],
+          "route": [
+            28,
+            8
+          ],
+          "arrivals": [
+            3.921792824503512,
+            6.742275574642539
+          ],
+          "delays": [
+            0.0,
+            1.9544299768632518
+          ],
+          "travel": 11.530121172421826,
+          "total_delay": 1.9544299768632518,
+          "cost": 13.484551149285078
+        },
+        {
+          "ids": [
+            9,
+            27
+          ],
+          "route": [
+            9,
+            27
+          ],
+          "arrivals": [
+            5.81888831989032,
+            7.975034657469692
+          ],
+          "delays": [
+            0.0,
+            0.5770380986505232
+          ],
+          "travel": 15.373031216288862,
+          "total_delay": 0.5770380986505232,
+          "cost": 15.950069314939384
+        },
+        {
+          "ids": [
+            10,
+            22
+          ],
+          "route": [
+            10,
+            22
+          ],
+          "arrivals": [
+            6.380471533406451,
+            9.064288551703394
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 18.12857710340679,
+          "total_delay": 0.0,
+          "cost": 18.12857710340679
+        },
+        {
+          "ids": [
+            11,
+            21
+          ],
+          "route": [
+            11,
+            21
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            2.8084452740590145
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 5.616890548118029,
+          "total_delay": 0.0,
+          "cost": 5.616890548118029
+        },
+        {
+          "ids": [
+            12,
+            31
+          ],
+          "route": [
+            31,
+            12
+          ],
+          "arrivals": [
+            4.815199889269212,
+            5.8791436034733415
+          ],
+          "delays": [
+            0.0,
+            0.1647895555746155
+          ],
+          "travel": 11.593497651372067,
+          "total_delay": 0.1647895555746155,
+          "cost": 11.758287206946683
+        },
+        {
+          "ids": [
+            14,
+            20
+          ],
+          "route": [
+            20,
+            14
+          ],
+          "arrivals": [
+            4.360621414028406,
+            6.9336198206213755
+          ],
+          "delays": [
+            0.0,
+            0.3525190361352717
+          ],
+          "travel": 13.514720605107481,
+          "total_delay": 0.3525190361352717,
+          "cost": 13.867239641242753
+        },
+        {
+          "ids": [
+            15,
+            29
+          ],
+          "route": [
+            15,
+            29
+          ],
+          "arrivals": [
+            4.9664325079427085,
+            5.969813410547875
+          ],
+          "delays": [
+            0.0,
+            0.08827931376077736
+          ],
+          "travel": 11.851347507334973,
+          "total_delay": 0.08827931376077736,
+          "cost": 11.93962682109575
+        },
+        {
+          "ids": [
+            17,
+            37
+          ],
+          "route": [
+            17,
+            37
+          ],
+          "arrivals": [
+            4.10674328768733,
+            5.2123283213248515
+          ],
+          "delays": [
+            0.0,
+            0.2394419857102985
+          ],
+          "travel": 10.185214656939404,
+          "total_delay": 0.2394419857102985,
+          "cost": 10.424656642649703
+        },
+        {
+          "ids": [
+            23,
+            25
+          ],
+          "route": [
+            23,
+            25
+          ],
+          "arrivals": [
+            8.302501147586678,
+            8.302501147586678
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 16.605002295173357,
+          "total_delay": 0.0,
+          "cost": 16.605002295173357
+        },
+        {
+          "ids": [
+            24,
+            30
+          ],
+          "route": [
+            24,
+            30
+          ],
+          "arrivals": [
+            3.7606912589988335,
+            3.7606912589988335
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 7.521382517997667,
+          "total_delay": 0.0,
+          "cost": 7.521382517997667
+        },
+        {
+          "ids": [
+            26,
+            33
+          ],
+          "route": [
+            26,
+            33
+          ],
+          "arrivals": [
+            6.566140083639157,
+            8.724030685456594
+          ],
+          "delays": [
+            0.0,
+            0.030873408934541047
+          ],
+          "travel": 17.417187961978648,
+          "total_delay": 0.030873408934541047,
+          "cost": 17.448061370913187
+        },
+        {
+          "ids": [
+            32,
+            35
+          ],
+          "route": [
+            32,
+            35
+          ],
+          "arrivals": [
+            3.1008403104997937,
+            3.1008403104997937
+          ],
+          "delays": [
+            0.0,
+            0.0
+          ],
+          "travel": 6.201680620999587,
+          "total_delay": 0.0,
+          "cost": 6.201680620999587
+        },
+        {
+          "ids": [
+            36,
+            38
+          ],
+          "route": [
+            38,
+            36
+          ],
+          "arrivals": [
+            4.9664325079427085,
+            5.964203073529379
+          ],
+          "delays": [
+            0.0,
+            0.09209024354563056
+          ],
+          "travel": 11.836315903513128,
+          "total_delay": 0.09209024354563056,
+          "cost": 11.928406147058759
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 3,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            14,
+            20
+          ],
+          "route": [
+            20,
+            14
+          ],
+          "arrivals": [
+            4.360621414028406,
+            6.9336198206213755
+          ],
+          "delays": [
+            0.0,
+            0.3525190361352717
+          ],
+          "travel": 13.514720605107481,
+          "total_delay": 0.3525190361352717,
+          "cost": 13.867239641242753
+        },
+        {
+          "ids": [
+            16,
+            28
+          ],
+          "route": [
+            16,
+            28
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972
+          ],
+          "travel": 7.849623874410931,
+          "total_delay": 0.006038225403905972,
+          "cost": 7.855662099814836
+        },
+        {
+          "ids": [
+            0,
+            34,
+            36
+          ],
+          "route": [
+            0,
+            34,
+            36
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            5.6402885179989095,
+            7.398593420530714
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.5264805905469654
+          ],
+          "travel": 13.270706250514461,
+          "total_delay": 1.5264805905469654,
+          "cost": 14.797186841061427
+        },
+        {
+          "ids": [
+            1,
+            5,
+            6
+          ],
+          "route": [
+            6,
+            5,
+            1
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.021912919389418,
+            5.012974885668808
+          ],
+          "delays": [
+            0.0,
+            0.10779724622057785,
+            0.10779724622057785
+          ],
+          "travel": 9.918152525117037,
+          "total_delay": 0.2155944924411557,
+          "cost": 10.133747017558193
+        },
+        {
+          "ids": [
+            2,
+            7,
+            39
+          ],
+          "route": [
+            2,
+            7,
+            39
+          ],
+          "arrivals": [
+            3.921792824503512,
+            6.861248706693658,
+            7.783508868385882
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 15.567017736771765,
+          "total_delay": 0.0,
+          "cost": 15.567017736771765
+        },
+        {
+          "ids": [
+            3,
+            13,
+            19
+          ],
+          "route": [
+            19,
+            13,
+            3
+          ],
+          "arrivals": [
+            4.697465445558014,
+            5.8167007632902346,
+            6.830464138169495
+          ],
+          "delays": [
+            0.0,
+            0.07508536248464193,
+            0.07508536248464193
+          ],
+          "travel": 13.585842913854348,
+          "total_delay": 0.15017072496928385,
+          "cost": 13.736013638823632
+        },
+        {
+          "ids": [
+            4,
+            10,
+            18
+          ],
+          "route": [
+            10,
+            4,
+            18
+          ],
+          "arrivals": [
+            6.380471533406451,
+            7.503495764605472,
+            7.503495764605472
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 15.006991529210945,
+          "total_delay": 0.0,
+          "cost": 15.006991529210945
+        },
+        {
+          "ids": [
+            8,
+            9,
+            21
+          ],
+          "route": [
+            21,
+            8,
+            9
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            4.787845597779286,
+            5.818888319890318
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 11.637776639780636,
+          "total_delay": 0.0,
+          "cost": 11.637776639780636
+        },
+        {
+          "ids": [
+            11,
+            12,
+            31
+          ],
+          "route": [
+            11,
+            31,
+            12
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            5.016300774662546,
+            6.080244488866676
+          ],
+          "delays": [
+            0.0,
+            0.20110088539333404,
+            0.36589044096794954
+          ],
+          "travel": 11.7945985367654,
+          "total_delay": 0.5669913263612836,
+          "cost": 12.361589863126685
+        },
+        {
+          "ids": [
+            15,
+            29,
+            38
+          ],
+          "route": [
+            15,
+            38,
+            29
+          ],
+          "arrivals": [
+            4.9664325079427085,
+            4.9664325079427085,
+            5.969813410547875
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.08827931376077736
+          ],
+          "travel": 11.851347507334973,
+          "total_delay": 0.08827931376077736,
+          "cost": 11.93962682109575
+        },
+        {
+          "ids": [
+            17,
+            32,
+            35
+          ],
+          "route": [
+            32,
+            35,
+            17
+          ],
+          "arrivals": [
+            3.1008403104997937,
+            3.1008403104997937,
+            4.10674328768733
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "travel": 8.21348657537466,
+          "total_delay": 0.0,
+          "cost": 8.21348657537466
+        },
+        {
+          "ids": [
+            22,
+            23,
+            25
+          ],
+          "route": [
+            23,
+            25,
+            22
+          ],
+          "arrivals": [
+            8.302501147586678,
+            8.302501147586678,
+            9.454663731625425
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.39037517992202986
+          ],
+          "travel": 18.518952283328822,
+          "total_delay": 0.39037517992202986,
+          "cost": 18.909327463250854
+        },
+        {
+          "ids": [
+            24,
+            30,
+            37
+          ],
+          "route": [
+            24,
+            30,
+            37
+          ],
+          "arrivals": [
+            3.7606912589988335,
+            3.7606912589988335,
+            6.502171842333791
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.529285506719238
+          ],
+          "travel": 11.475058177948345,
+          "total_delay": 1.529285506719238,
+          "cost": 13.004343684667582
+        },
+        {
+          "ids": [
+            26,
+            27,
+            33
+          ],
+          "route": [
+            26,
+            27,
+            33
+          ],
+          "arrivals": [
+            6.566140083639157,
+            7.397996558819169,
+            9.990645483993697
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.2974882074716447
+          ],
+          "travel": 18.68380276051575,
+          "total_delay": 1.2974882074716447,
+          "cost": 19.981290967987395
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "n": 40,
+      "k": 4,
+      "status": "solver_certified_optimal",
+      "batches": [
+        {
+          "ids": [
+            14,
+            20
+          ],
+          "route": [
+            20,
+            14
+          ],
+          "arrivals": [
+            4.360621414028406,
+            6.9336198206213755
+          ],
+          "delays": [
+            0.0,
+            0.3525190361352717
+          ],
+          "travel": 13.514720605107481,
+          "total_delay": 0.3525190361352717,
+          "cost": 13.867239641242753
+        },
+        {
+          "ids": [
+            2,
+            16,
+            28
+          ],
+          "route": [
+            16,
+            2,
+            28
+          ],
+          "arrivals": [
+            3.110204849310693,
+            3.927831049907418,
+            3.927831049907418
+          ],
+          "delays": [
+            0.0,
+            0.006038225403905972,
+            0.006038225403905972
+          ],
+          "travel": 7.849623874410931,
+          "total_delay": 0.012076450807811945,
+          "cost": 7.8617003252187425
+        },
+        {
+          "ids": [
+            26,
+            27,
+            33
+          ],
+          "route": [
+            26,
+            27,
+            33
+          ],
+          "arrivals": [
+            6.566140083639157,
+            7.397996558819169,
+            9.990645483993697
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.2974882074716447
+          ],
+          "travel": 18.68380276051575,
+          "total_delay": 1.2974882074716447,
+          "cost": 19.981290967987395
+        },
+        {
+          "ids": [
+            0,
+            22,
+            23,
+            25
+          ],
+          "route": [
+            0,
+            23,
+            25,
+            22
+          ],
+          "arrivals": [
+            3.8707789787656814,
+            8.302501147586678,
+            8.302501147586678,
+            9.454663731625425
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            0.39037517992202986
+          ],
+          "travel": 18.518952283328822,
+          "total_delay": 0.39037517992202986,
+          "cost": 18.909327463250854
+        },
+        {
+          "ids": [
+            1,
+            5,
+            6,
+            36
+          ],
+          "route": [
+            6,
+            5,
+            1,
+            36
+          ],
+          "arrivals": [
+            3.0842053159199336,
+            4.021912919389418,
+            5.012974885668808,
+            5.979910076204327
+          ],
+          "delays": [
+            0.0,
+            0.10779724622057785,
+            0.10779724622057785,
+            0.10779724622057785
+          ],
+          "travel": 11.852022906188076,
+          "total_delay": 0.32339173866173354,
+          "cost": 12.175414644849809
+        },
+        {
+          "ids": [
+            3,
+            19,
+            24,
+            30
+          ],
+          "route": [
+            24,
+            30,
+            19,
+            3
+          ],
+          "arrivals": [
+            3.7606912589988335,
+            3.7606912589988335,
+            4.697465445558014,
+            6.830464138169495
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            0.07508536248464193
+          ],
+          "travel": 13.585842913854348,
+          "total_delay": 0.07508536248464193,
+          "cost": 13.66092827633899
+        },
+        {
+          "ids": [
+            4,
+            10,
+            18,
+            34
+          ],
+          "route": [
+            34,
+            10,
+            4,
+            18
+          ],
+          "arrivals": [
+            5.6402885179989095,
+            6.630816166279912,
+            7.753840397478934,
+            7.753840397478934
+          ],
+          "delays": [
+            0.0,
+            0.2503446328734613,
+            0.2503446328734613,
+            0.2503446328734613
+          ],
+          "travel": 15.257336162084407,
+          "total_delay": 0.7510338986203839,
+          "cost": 16.00837006070479
+        },
+        {
+          "ids": [
+            7,
+            8,
+            9,
+            39
+          ],
+          "route": [
+            8,
+            9,
+            7,
+            39
+          ],
+          "arrivals": [
+            4.787845597779287,
+            5.81888831989032,
+            8.650230242172423,
+            9.572490403864647
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            1.7889815354787642,
+            1.7889815354787642
+          ],
+          "travel": 17.35599927225053,
+          "total_delay": 3.5779630709575283,
+          "cost": 20.93396234320806
+        },
+        {
+          "ids": [
+            11,
+            12,
+            21,
+            31
+          ],
+          "route": [
+            11,
+            21,
+            31,
+            12
+          ],
+          "arrivals": [
+            2.8084452740590145,
+            2.8084452740590145,
+            5.016300774662546,
+            6.080244488866676
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.20110088539333404,
+            0.36589044096794954
+          ],
+          "travel": 11.7945985367654,
+          "total_delay": 0.5669913263612836,
+          "cost": 12.361589863126685
+        },
+        {
+          "ids": [
+            13,
+            15,
+            29,
+            38
+          ],
+          "route": [
+            15,
+            38,
+            29,
+            13
+          ],
+          "arrivals": [
+            4.9664325079427085,
+            4.9664325079427085,
+            5.969813410547875,
+            7.814302801992558
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.08827931376077736,
+            2.0726874011869656
+          ],
+          "travel": 13.55591820279815,
+          "total_delay": 2.160966714947743,
+          "cost": 15.716884917745894
+        },
+        {
+          "ids": [
+            17,
+            32,
+            35,
+            37
+          ],
+          "route": [
+            32,
+            35,
+            17,
+            37
+          ],
+          "arrivals": [
+            3.1008403104997937,
+            3.1008403104997937,
+            4.10674328768733,
+            5.2123283213248515
+          ],
+          "delays": [
+            0.0,
+            0.0,
+            0.0,
+            0.2394419857102985
+          ],
+          "travel": 10.185214656939404,
+          "total_delay": 0.2394419857102985,
+          "cost": 10.424656642649703
+        }
+      ]
+    }
+  ]
+}

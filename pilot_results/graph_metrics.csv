@@ -1,0 +1,5 @@
+seed,n,edge_count,mean_degree,edge_density,maximum_matching_size,matching_ratio,min_pair_trip_count,clique_number,clique_status,isolated_fraction,feasible_size_1,feasible_size_2,feasible_size_3,feasible_size_4
+0,10,40,8.0,0.8888888888888888,5,1.0,5,8,exact_branch_and_bound,0.0,10,40,59,34
+0,20,162,16.2,0.8526315789473684,10,1.0,10,15,exact_branch_and_bound,0.0,20,162,582,1038
+1,10,45,9.0,1.0,5,1.0,5,10,exact_branch_and_bound,0.0,10,45,73,44
+1,20,175,17.5,0.9210526315789473,10,1.0,10,17,exact_branch_and_bound,0.0,20,175,675,1287

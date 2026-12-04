@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "utc": "2026-12-04T02:23:17.380221+00:00",
+  "graph_rows": 120,
+  "solution_rows": 480,
+  "effective_rows": 120,
+  "selected_route_records": 480,
+  "selected_batches_recomputed": 6507,
+  "max_extra_delay_min": 7.903340911773693,
+  "monotonic_inequalities_checked": 360,
+  "exact_or_certified": 480,
+  "checks": [
+    "saved network vs regeneration",
+    "all-pairs Dijkstra from saved edge weights",
+    "order draws vs regeneration",
+    "all 120 E1 metrics recomputed",
+    "each selected partition covers each order once",
+    "all arrivals delays travel and objectives recomputed",
+    "each selected batch route reoptimized by scalar permutation enumeration",
+    "ILP certificates reconcile primal and dual bounds",
+    "nested-limit objective monotonicity",
+    "all per-instance effective limits recomputed"
+  ]
+}
